@@ -1,7 +1,7 @@
 // src/App.tsx
 import "./App.css";
 import AppRoutes from "./routes/AppRoutes";
-import { CareerChatbot } from "./components/chatbot/CareerChatbot";
+import  CareerChatbot  from "./components/chatbot/CareerChatbot";
 
 export default function App() {
   return (
